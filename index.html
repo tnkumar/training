@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lern Training Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Lern Compliance & Safety Academy</h1>
+      <p>Three focused courses · Approx. 1 hour total runtime</p>
+    </header>
+
+    <main>
+      <section id="auth-section">
+        <h2>Select Your Role</h2>
+        <div class="auth-controls">
+          <label for="user-select">User</label>
+          <select id="user-select"></select>
+          <button id="login-btn">Enter</button>
+        </div>
+      </section>
+
+      <section id="dashboard" class="hidden">
+        <div class="dashboard-header">
+          <div>
+            <h2 id="welcome-message"></h2>
+            <p id="role-message"></p>
+          </div>
+          <button id="logout-btn" class="secondary">Switch User</button>
+        </div>
+
+        <div class="dashboard-content">
+          <aside>
+            <h3>Courses</h3>
+            <ul id="course-list"></ul>
+            <div class="summary-card">
+              <h4>Training Snapshot</h4>
+              <p id="total-duration"></p>
+              <p id="course-count"></p>
+              <p id="enrollment-count"></p>
+            </div>
+          </aside>
+
+          <section id="course-detail">
+            <div id="course-intro" class="placeholder">
+              <p>Select a course to begin.</p>
+            </div>
+          </section>
+
+          <section id="chat-agent">
+            <div class="chat-header">
+              <h3>Training Assistant</h3>
+              <p>Ask questions during your session.</p>
+            </div>
+            <div id="chat-log" class="chat-log"></div>
+            <form id="chat-form">
+              <input
+                type="text"
+                id="chat-input"
+                placeholder="Ask about policies, schedules, or quizzes..."
+                autocomplete="off"
+              />
+              <button type="submit">Send</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© 2025 Lern. Prepared by Training Lead: Alex Morgan.</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
